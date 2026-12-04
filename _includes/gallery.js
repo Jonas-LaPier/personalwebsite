@@ -1,8 +1,8 @@
 // Education galleries: a full-screen mosaic of two-sided photo cards.
 // Inlined into the page right after the tiles so photos start downloading
 // while the HTML is still parsing, not after an extra script request.
-// Every few seconds one tile crossfades to a new photo; clicking a tile
-// swings it around its vertical center line to reveal a new photo on the back.
+// Clicking a tile swings it around its vertical center line to reveal a new
+// photo on the back; after 5 seconds without a flip, a random tile flips itself.
 (() => {
   const data = document.getElementById('gallery-photos');
   if (!data) return;
@@ -10,15 +10,15 @@
   if (!photos.length) return;
 
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const SWAP_EVERY = 6000;   // ms between automatic swaps
-  const FADE = 1800;         // must match .fade-in transition in gallery.css
+  const IDLE = 5000;   // ms with no flips before an automatic flip
+  const FLIP = 950;    // flip duration; matches the .card transition in gallery.css
 
   const allTiles = [...document.querySelectorAll('.mosaic .tile')];
   const visibleTiles = () => allTiles.filter((t) => t.offsetParent !== null);
   const state = new Map();   // tile -> { index, deg, face, busy }
   allTiles.forEach((t) => state.set(t, { index: null, deg: 0, face: 0, busy: false }));
   const faces = (t) => [...t.querySelectorAll('.face')];
-  const baseImg = (face) => face.querySelector('img:not(.fade-in)');
+  const baseImg = (face) => face.querySelector('img');
   const loaded = new Set();  // image URLs the browser already has
 
   const shape = (tile) => {
@@ -75,7 +75,6 @@
       card.style.transform = '';
       card.offsetWidth;   // apply the reset before re-enabling the transition
       card.style.transition = '';
-      t.querySelectorAll('.fade-in').forEach((n) => n.remove());
     });
     visibleTiles().forEach((t) => {
       const i = pick(t);
@@ -87,7 +86,7 @@
   fill();
 
   // Once the visible photos are in, quietly fetch the rest (small versions),
-  // one at a time, so later flips and fades are instant.
+  // one at a time, so later flips are instant.
   const preload = () => {
     const queue = photos.map((p) => p.thumb).filter((u) => !loaded.has(u));
     const next = () => {
@@ -104,46 +103,18 @@
   if (document.readyState === 'complete') preload();
   else window.addEventListener('load', preload, { once: true });
 
-  // ---------- Automatic crossfade ----------
+  // ---------- Card flips (clicks and automatic) ----------
+  // A flip swings the tile around its vertical center line to reveal a new
+  // photo on the back. An automatic flip happens only once no tile has
+  // flipped for IDLE ms; every flip, clicked or automatic, restarts that wait.
   let lastTile = null;
-  const fade = (tile) => {
-    const s = state.get(tile);
-    if (s.busy) return;
-    const i = pick(tile);
-    if (i === null) return;
-    s.index = i;
-    const face = faces(tile)[s.face];
-    const url = urlFor(tile, i);
-    const over = new Image();
-    over.alt = '';
-    over.className = 'fade-in';
-    over.onload = () => {
-      loaded.add(url);
-      face.appendChild(over);
-      requestAnimationFrame(() => requestAnimationFrame(() => over.classList.add('on')));
-      setTimeout(() => {
-        if (!over.isConnected) return;
-        const base = baseImg(face);
-        base.className = '';
-        base.dataset.index = i;
-        base.src = url;
-        face.style.backgroundImage = `url("${photos[i].blur}")`;
-        over.remove();
-      }, FADE + 100);
-    };
-    over.src = url;
+  let idleTimer = null;
+  const scheduleAuto = () => {
+    clearTimeout(idleTimer);
+    if (reduced || photos.length <= visibleTiles().length) return;
+    idleTimer = setTimeout(autoFlip, IDLE);
   };
-  const autoSwap = () => {
-    if (document.hidden) return;
-    const tiles = visibleTiles().filter((t) => t !== lastTile && !state.get(t).busy);
-    const tile = tiles[Math.floor(Math.random() * tiles.length)];
-    if (!tile) return;
-    fade(tile);
-    lastTile = tile;
-  };
-  if (!reduced && photos.length > visibleTiles().length) setInterval(autoSwap, SWAP_EVERY);
 
-  // ---------- Click to flip (starts immediately) ----------
   const flip = (tile, clickX) => {
     const s = state.get(tile);
     if (s.busy) return;
@@ -151,19 +122,33 @@
     if (i === null) return;
     s.busy = true;
     s.index = i;
-    lastTile = tile;   // keep the timer from swapping it right after
-    const hidden = faces(tile)[1 - s.face];
-    hidden.querySelectorAll('.fade-in').forEach((n) => n.remove());
-    show(hidden, tile, i, 'high');
+    lastTile = tile;
+    clearTimeout(idleTimer);
+    show(faces(tile)[1 - s.face], tile, i, 'high');
     // Press the right half and that side swings away; the left half, the other way.
     const r = tile.getBoundingClientRect();
     s.deg += clickX >= r.left + r.width / 2 ? 180 : -180;
     s.face = 1 - s.face;
     tile.classList.add('flipping');
     tile.querySelector('.card').style.transform = `rotateY(${s.deg}deg)`;
-    setTimeout(() => { s.busy = false; tile.classList.remove('flipping'); }, reduced ? 0 : 950);
+    setTimeout(() => {
+      s.busy = false;
+      tile.classList.remove('flipping');
+      scheduleAuto();
+    }, reduced ? 0 : FLIP);
   };
+
+  function autoFlip() {
+    if (document.hidden) { scheduleAuto(); return; }
+    const tiles = visibleTiles().filter((t) => t !== lastTile && !state.get(t).busy);
+    const tile = tiles[Math.floor(Math.random() * tiles.length)];
+    if (!tile) { scheduleAuto(); return; }
+    const r = tile.getBoundingClientRect();
+    flip(tile, r.left + Math.random() * r.width);   // random swing direction
+  }
+
   allTiles.forEach((tile) => tile.addEventListener('click', (e) => flip(tile, e.clientX)));
+  scheduleAuto();
 
   // ---------- Re-lay out when the tile count changes (phone <-> desktop) ----------
   let resizeTimer;

@@ -28,7 +28,7 @@
 .t7 { grid-area: g; } .t8 { grid-area: h; } .t9 { grid-area: i; }
 
 /* Each tile is a two-sided card. Clicking swings it around its vertical
-   center line to reveal a new photo on the back; the timer crossfades. */
+   center line to reveal a new photo on the back. */
 .tile {
   position: relative;
   perspective: 1400px;
@@ -60,8 +60,6 @@
   object-fit: cover;
   object-position: 50% 35%;
 }
-.face img.fade-in { opacity: 0; transition: opacity 1.8s ease; }
-.face img.fade-in.on { opacity: 1; }
 .face img { transition: opacity .35s ease; }
 .face img.loading { opacity: 0; }
 
@@ -109,7 +107,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .card { transition: none; }
-  .face img.fade-in { transition: opacity .3s ease; }
 }
 
 /* The full-bleed mosaic uses 100vw; keep the scrollbar from causing sideways scroll. */
