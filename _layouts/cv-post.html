@@ -1,0 +1,63 @@
+---
+layout: default
+nav: cv
+---
+{% comment %}
+  Hidden CV post. Title, authors/organization, dates and the external link come
+  from the matching entry in _data/cv.yml (the entry whose `post:` equals this
+  file's name). Files to view and download are listed in this post's front matter.
+{% endcomment %}
+{% assign item = nil %}
+{% assign section_title = '' %}
+{% for s in site.data.cv %}{% for i in s.items %}{% if i.post == page.slug %}{% assign item = i %}{% assign section_title = s.title %}{% endif %}{% endfor %}{% endfor %}
+<article class="article cv-post">
+  <a class="back" href="{{ '/cv/' | relative_url }}">← Back to CV</a>
+  <header>
+    {% if section_title != '' %}<p class="eyebrow">{{ section_title }}</p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if item %}
+      {% if item.organization != '' %}<p class="meta cv-post-org">{{ item.organization }}{% if item.location != '' %} · {{ item.location }}{% endif %}</p>{% endif %}
+      <p class="meta">{{ item.start_date }}{% if item.start_date != '' and item.end_date != '' %} — {% endif %}{{ item.end_date }}{% if item.description != '' %} · {{ item.description }}{% endif %}</p>
+    {% endif %}
+    {% if item.link != '' or page.files %}
+    <div class="cv-post-actions">
+      {% if item.link != '' %}<a class="pill" href="{{ item.link }}" target="_blank" rel="noopener">{{ page.link_label | default: 'View original' }} ↗</a>{% endif %}
+      {% for file in page.files %}<a class="pill" href="{{ file.path | relative_url }}" download>Download {{ file.label | downcase }}</a>{% endfor %}
+    </div>
+    {% endif %}
+  </header>
+
+  <div class="prose article-body">{{ content }}</div>
+
+  {% for file in page.files %}
+    {% assign ext = file.path | split: '.' | last | downcase %}
+    <figure class="doc-viewer">
+      <figcaption>
+        <span>{{ file.label }}</span>
+        <span class="doc-links">
+          <a href="{{ file.path | relative_url }}" target="_blank" rel="noopener">Open</a>
+          <a href="{{ file.path | relative_url }}" download>Download</a>
+        </span>
+      </figcaption>
+      {% if ext == 'pdf' %}
+        <object class="doc-frame" data="{{ file.path | relative_url }}#view=FitH" type="application/pdf">
+          <p class="doc-fallback">This browser can't show the PDF here. <a href="{{ file.path | relative_url }}" download>Download it</a> instead.</p>
+        </object>
+      {% else %}
+        <p class="doc-fallback">This file can't be previewed in the browser. <a href="{{ file.path | relative_url }}" download>Download it</a>.</p>
+      {% endif %}
+    </figure>
+  {% endfor %}
+
+  {% if page.related %}
+  <aside class="cv-related">
+    <h2>Related</h2>
+    <ul>
+    {% for slug in page.related %}
+      {% assign rel = site.cv_posts | where: 'slug', slug | first %}
+      {% if rel %}<li><a href="{{ rel.url | relative_url }}">{{ rel.title }}</a></li>{% endif %}
+    {% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
+</article>

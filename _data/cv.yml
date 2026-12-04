@@ -25,6 +25,7 @@
 - title: Articles and Publications
   items:
     - title: Electrochemical Debromination of Brominated Aromatic Flame Retardants Using Activated Carbon-Based Cathodes
+      post: debromination-activated-carbon-cathodes
       organization: LaPier J, Liu YJ, King J, Béguerie T, Nzihou A, Mitch W · Environmental Science & Technology 60(1), 1346–1356
       location: ""
       start_date: ""
@@ -32,6 +33,7 @@
       description: "DOI: 10.1021/acs.est.5c03324"
       link: https://doi.org/10.1021/acs.est.5c03324
     - title: "Quaternary Ammonium Compounds: A Chemical Class of Emerging Concern"
+      post: quaternary-ammonium-compounds-review
       organization: Arnold W, Blum A, Branyan J, Bruton T, Carignan C, Cortopassi G, Datta S, DeWitt J, Doherty A, Halden R, Harari H, Hartmann E, Hrubec T, Iyer S, Kwiatkowski C, LaPier J, Li D, Li L, Muñiz Ortiz J, Salamova A, Schettler T, Seguin R, Soehl A, Sutton R, Xu L, Zheng G · Environmental Science & Technology 57(20), 7645–7665
       location: ""
       start_date: ""
@@ -39,6 +41,7 @@
       description: "DOI: 10.1021/acs.est.2c08244"
       link: https://doi.org/10.1021/acs.est.2c08244
     - title: Eliminate useless uses of forever chemicals
+      post: the-hill-useless-uses-of-pfas
       organization: LaPier J, Kwiatkowski C · The Hill
       location: ""
       start_date: ""
@@ -46,6 +49,7 @@
       description: ""
       link: https://thehill.com/opinion/energy-environment/3940000-eliminate-useless-uses-of-forever-chemicals/
     - title: Evaluating the Performance of Per- and Polyfluoroalkyl Substance Finishes on Upholstery Fabrics
+      post: pfas-upholstery-finishes
       organization: LaPier J, Blum A, Brown BR, Kwiatkowski C, Phillips B, Ray H, Sun G · AATCC Journal of Research 10(4), 205–213
       location: ""
       start_date: ""
@@ -53,6 +57,7 @@
       description: "DOI: 10.1177/24723444231159856"
       link: https://doi.org/10.1177/24723444231159856
     - title: "HazeL: A Low-Cost Learning Platform for Aerosol Measurements"
+      post: hazel-aerosol-learning-platform
       organization: Andrew de Vera G, Brown B, Cortesa S, Dai M, Bruno J, LaPier J, Sule N, Hancock M, Yoon B, Chalah A, Sunderland E, Wofsy C
       location: ""
       start_date: ""
@@ -60,6 +65,7 @@
       description: "DOI: 10.1021/acs.jchemed.2c00535"
       link: https://doi.org/10.1021/acs.jchemed.2c00535
     - title: Official health communications are failing PFAS-contaminated communities
+      post: pfas-health-communications
       organization: Ducatman A, LaPier J, Fuoco R, DeWitt J · Environmental Health 21, 51
       location: ""
       start_date: ""
@@ -67,6 +73,7 @@
       description: "DOI: 10.1186/s12940-022-00857-9"
       link: https://doi.org/10.1186/s12940-022-00857-9
     - title: Analytical Functions for 200 West Pump-and-Treat SCADA Sensor Data
+      post: hanford-pump-and-treat-analytics
       organization: LaPier J, Johnson C · Pacific Northwest National Laboratory, PNNL-30194
       location: Richland, WA
       start_date: ""
@@ -74,6 +81,7 @@
       description: "DOI: 10.2172/1734568"
       link: https://doi.org/10.2172/1734568
     - title: Optimizing Portable Pulse Oximetry Measurement Accuracy and Consistency during Exercise
+      post: pulse-oximetry-exercise-accuracy
       organization: LaPier J, Chatellier MC · Journal of Acute Care Physical Therapy 8(3), 96–105
       location: ""
       start_date: ""
@@ -81,6 +89,7 @@
       description: ""
       link: ""
     - title: Can Low Cost Fingertip Pulse Oximeters be Used to Measure Oxygen Saturation and Heart Rate during Walking?
+      post: fingertip-pulse-oximeters-walking
       organization: LaPier J, Chatellier MC · International Journal of Physiotherapy and Research 4(5), 1689–1695
       location: ""
       start_date: ""
@@ -88,6 +97,7 @@
       description: "DOI: 10.16965/ijpr.2016.166"
       link: https://doi.org/10.16965/ijpr.2016.166
     - title: Pulse Oximetry Accuracy during Treadmill Walking – the Challenge of Measuring Oxygen Saturation and Heart Rate
+      post: pulse-oximetry-treadmill-abstract
       organization: Chatellier M, Koster B, LaPier J · Cardiopulmonary Physical Therapy Journal 27(1), 38
       location: ""
       start_date: ""
@@ -95,6 +105,7 @@
       description: Abstract
       link: ""
     - title: "Post-operative Lifting Restrictions: The Weight of Common Household Items"
+      post: post-operative-lifting-restrictions
       organization: Chatellier MC, LaPier J · GeriNotes 22(4), 27–30
       location: ""
       start_date: ""
@@ -105,6 +116,7 @@
 - title: Presentations
   items:
     - title: Electrochemical Reduction of Bromo-Aromatics on Activated Carbon Electrodes
+      post: acs-2023-bromo-aromatics-talk
       organization: American Chemical Society
       location: San Francisco, CA
       start_date: ""
@@ -112,6 +124,7 @@
       description: ""
       link: ""
     - title: Evaluating the Performance of PFAS Finishes on Upholstery Fabrics
+      post: aatcc-2022-pfas-upholstery-talk
       organization: American Association of Textile Chemists and Colorists Textile Discovery Summit
       location: Charlotte, NC
       start_date: ""
@@ -119,6 +132,7 @@
       description: ""
       link: ""
     - title: Analytical Functions for the Hanford 200 West Pump-and-Treat Sensor Data
+      post: wm-2021-hanford-sensor-talk
       organization: Waste Management Conference
       location: Virtual
       start_date: ""
@@ -126,6 +140,7 @@
       description: ""
       link: ""
     - title: Pulse Oximetry Accuracy During Treadmill Walking – The Challenge of Measuring Exercise Oxygen Saturation and Heart Rate
+      post: apta-csm-2016-pulse-oximetry-talk
       organization: American Physical Therapy Association Combined Sections Meeting
       location: Anaheim, CA
       start_date: ""
@@ -133,6 +148,7 @@
       description: ""
       link: ""
     - title: Accuracy of Heart Rate Measurements Obtained with 10 Different Pulse Oximeters After Cold Exposure
+      post: ncur-2015-oximeter-cold-exposure-talk
       organization: 29th National Conference on Undergraduate Research
       location: Eastern Washington University, Cheney, WA
       start_date: ""
@@ -143,6 +159,7 @@
 - title: Work Experience
   items:
     - title: Teaching Assistant
+      post: stanford-teaching-assistant
       organization: Stanford University
       location: Stanford, CA
       start_date: Winter 2025
@@ -153,6 +170,7 @@
         - TA for Providing Safe Water for the Developing and Developed World with Professor Mitch
       link: ""
     - title: Green Science Policy Institute Intern
+      post: green-science-policy-institute
       organization: Green Science Policy Institute
       location: ""
       start_date: July 2021
@@ -163,6 +181,7 @@
         - Led a project studying the effectiveness of PFAS treatments on commercial textiles in real-world conditions
       link: ""
     - title: Teaching Assistant
+      post: harvard-teaching-assistant
       organization: Harvard University
       location: Cambridge, MA
       start_date: February 2021
@@ -173,6 +192,7 @@
         - Led a weekly section and held office hours
       link: ""
     - title: PNNL Intern
+      post: pnnl-intern
       organization: Pacific Northwest National Laboratory
       location: ""
       start_date: June 2020
@@ -183,6 +203,7 @@
         - Conducted data analytics for pump-and-treat remediation efforts at the U.S. Department of Energy Hanford Site
       link: ""
     - title: Research Assistant
+      post: harvard-research-assistant
       organization: Harvard John A. Paulson School of Engineering and Applied Sciences
       location: Cambridge, MA
       start_date: Spring 2019

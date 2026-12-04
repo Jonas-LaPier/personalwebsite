@@ -1,0 +1,98 @@
+/* Hidden CV posts (one per CV entry) and the links to them on the CV page. */
+
+.cv-item h3 a.cv-post-link {
+  text-decoration: none;
+  background-image: linear-gradient(var(--line), var(--line));
+  background-size: 100% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-image .2s ease;
+}
+.cv-item h3 a.cv-post-link:hover { background-image: linear-gradient(var(--accent), var(--accent)); }
+
+.cv-item-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin: .6rem 0 0;
+  font-size: .8rem;
+  font-weight: 600;
+}
+.cv-item-links a { color: var(--accent); text-decoration: none; }
+.cv-item-links a + a { color: var(--muted); font-weight: 500; }
+.cv-item-links a:hover { text-decoration: underline; }
+
+.cv-post header { padding: 3rem 0 1.5rem; }
+.cv-post h1 {
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
+  letter-spacing: -.035em;
+  line-height: 1.08;
+  margin-bottom: 1.25rem;
+}
+.cv-post .meta { margin: 0 0 .35rem; }
+.cv-post-org { font-size: .9rem; color: var(--ink); }
+
+.cv-post-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin-top: 1.5rem;
+}
+.pill {
+  display: inline-block;
+  padding: .45rem .95rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: .78rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.pill:hover { border-color: var(--ink); }
+
+.cv-post .article-body { margin: 1.5rem 0 0; }
+
+.doc-viewer {
+  margin: 3.5rem 0 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--paper);
+}
+.doc-viewer figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: .8rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+  font-size: .85rem;
+  font-weight: 600;
+}
+.doc-links { display: flex; gap: 1rem; font-weight: 500; }
+.doc-links a { color: var(--accent); text-decoration: none; }
+.doc-links a:hover { text-decoration: underline; }
+.doc-frame {
+  display: block;
+  width: 100%;
+  height: min(85vh, 1000px);
+  min-height: 480px;
+  border: 0;
+}
+.doc-fallback { margin: 0; padding: 2rem 1.1rem; color: var(--muted); font-size: .9rem; }
+
+.cv-related {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+.cv-related h2 { font-size: 1.5rem; margin-bottom: .75rem; }
+.cv-related ul { margin: 0; padding-left: 1.1rem; }
+.cv-related li + li { margin-top: .4rem; }
+.cv-related a { color: inherit; }
+
+@media (max-width: 760px) {
+  .cv-post header { padding-top: 2rem; }
+  .doc-frame { height: 70vh; min-height: 360px; }
+}

@@ -16,9 +16,14 @@ collections:
   extras:
     output: true
     permalink: /extras/:name/
+  cv_posts:
+    output: true
+    permalink: /cv/:name/
 markdown: kramdown
 exclude:
   - README.md
   - EDITING.md
   - Gemfile
   - Gemfile.lock
+  - vendor
+  - .bundle

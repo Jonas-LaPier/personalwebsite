@@ -44,6 +44,22 @@ Science and Extras are completely separate collections. A file added to `_scienc
 
 To keep an unpublished draft, store it outside `_science` and `_extras` until it is ready.
 
+## CV summary pages (hidden)
+
+Each CV entry with a `post:` value in `_data/cv.yml` links to a summary page in `_cv_posts/` (e.g. `post: pfas-upholstery-finishes` → `_cv_posts/pfas-upholstery-finishes.md`). These pages are reachable only from the CV; they never appear on the Science or Extras pages. Title, authors, dates and the DOI/link come from `cv.yml`; write the summary in the post body.
+
+To attach a paper, slides or poster: upload the file to `assets/files/cv/`, then list it in the post's front matter. PDFs get an inline viewer plus Open/Download buttons; other file types get a download button.
+
+```yaml
+files:
+  - label: Paper
+    path: /assets/files/cv/pfas-upholstery-finishes.pdf
+  - label: Slides
+    path: /assets/files/cv/aatcc-2022-slides.pdf
+```
+
+`related:` lists other CV post names to link at the bottom of the page.
+
 ## Preview and publishing
 
 After each commit, open the repository's **Actions** tab to watch the Pages build. Published changes may take several minutes to appear. For an unpublished preview, create a branch, make your edits there, and merge it into `main` when ready.
