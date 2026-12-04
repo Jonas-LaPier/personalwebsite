@@ -66,6 +66,14 @@
   };
   if (!reduced && photos.length > visibleTiles().length) setInterval(swap, SWAP_EVERY);
 
+  // Clicking a tile swaps it for a photo that isn't on screen yet.
+  allTiles.forEach((tile) => tile.addEventListener('click', () => {
+    const i = pick(tile, shown.get(tile));
+    if (i === null) return;
+    place(tile, i, false);
+    lastTile = tile;   // keep the timer from immediately swapping it again
+  }));
+
   let resizeTimer;
   let lastCount = visibleTiles().length;
   window.addEventListener('resize', () => {

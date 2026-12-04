@@ -33,6 +33,7 @@
   border: 0;
   overflow: hidden;
   background: #1b2826;
+  cursor: pointer;
 }
 .tile img {
   position: absolute;
