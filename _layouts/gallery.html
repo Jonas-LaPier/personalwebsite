@@ -4,14 +4,14 @@ nav: cv
 ---
 {% comment %}
   Hidden photo gallery for an Education entry: a full-screen mosaic whose tiles
-  slowly crossfade between photos. Front matter:
+  slowly crossfade between photos; clicking one flips it to a new photo. Front matter:
     title, gallery: key in _data/galleries.yml
 {% endcomment %}
 {% assign photos = site.data.galleries[page.gallery] %}
 <section class="mosaic-wrap" aria-label="{{ page.title }} photos">
   <h1 class="visually-hidden">{{ page.title }}</h1>
   <div class="mosaic" aria-hidden="true">
-    {% for i in (1..9) %}<div class="tile t{{ i }}"><img alt=""><img alt=""></div>{% endfor %}
+    {% for i in (1..9) %}<div class="tile t{{ i }}"><div class="card"><div class="face front"><img alt=""></div><div class="face back"><img alt=""></div></div></div>{% endfor %}
   </div>
   <a class="mosaic-back" href="{{ '/cv/' | relative_url }}">← Back to CV</a>
 </section>

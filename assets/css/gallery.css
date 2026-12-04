@@ -1,4 +1,4 @@
-/* Education galleries: full-screen mosaic with slow crossfades. */
+/* Education galleries: full-screen mosaic of flip-card tiles. */
 
 .mosaic-wrap {
   position: relative;
@@ -27,26 +27,43 @@
 .t4 { grid-area: d; } .t5 { grid-area: e; } .t6 { grid-area: f; }
 .t7 { grid-area: g; } .t8 { grid-area: h; } .t9 { grid-area: i; }
 
+/* Each tile is a two-sided card. Clicking swings it around its vertical
+   center line to reveal a new photo on the back; the timer crossfades. */
 .tile {
   position: relative;
-  padding: 0;
-  border: 0;
-  overflow: hidden;
+  perspective: 1400px;
   background: #1b2826;
   cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
-.tile img {
+.tile.flipping { z-index: 1; }
+.card {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform .9s cubic-bezier(.45, .05, .25, 1);
+}
+.face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  background: #1b2826;
+}
+.face.back { transform: rotateY(180deg); }
+.face img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: 50% 35%;
-  opacity: 0;
-  transition: opacity 1.8s ease;
 }
-.tile img.on { opacity: 1; }
-.tile img.instant { transition: opacity .6s ease; }
+.face img.fade-in { opacity: 0; transition: opacity 1.8s ease; }
+.face img.fade-in.on { opacity: 1; }
+.face img.first { opacity: 0; transition: opacity .6s ease; }
+.face img.first.on { opacity: 1; }
 
 .mosaic-back {
   position: absolute;
@@ -91,7 +108,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tile img, .tile img.on { transition: opacity .3s ease; }
+  .card { transition: none; }
+  .face img.fade-in, .face img.first { transition: opacity .3s ease; }
 }
 
 /* The full-bleed mosaic uses 100vw; keep the scrollbar from causing sideways scroll. */
