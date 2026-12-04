@@ -1,257 +1,319 @@
-# Photo galleries for the Education entries on the CV.
-# Images live in assets/images/gallery/<set>/ (full size) and .../thumbs/ (grid).
-# Add a line per photo; w/h are the thumbnail's pixel size (used to avoid layout jump).
+# Photo galleries for the Education entries on the CV (generated).
+# src: ~1100px for large tiles; thumb: ~480px for small tiles; blur: tiny inline placeholder.
+# w/h: thumb pixel size, used to match photos to tall/wide tiles.
 
 highschool:
   - src: /assets/images/gallery/highschool/01.webp
     thumb: /assets/images/gallery/highschool/thumbs/01.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABwBACdASoPABQAPu1iqU2ppaOiMAgBMB2JZAC06CMDq0uuJEIkBFcxfFMVqAD+qyKkA6fKBYUOHvwFD+ZGBkdOMaSfsKPyfsf2z0C26HPO7iY/Y79iLvfOxL2V/mdlUns1FwC66W5A4oByYL3fsgA+Wpasqn6Flz7+cyX4AAA="
   - src: /assets/images/gallery/highschool/02.webp
     thumb: /assets/images/gallery/highschool/thumbs/02.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwAwCdASoPABQAPu1iqU2ppaOiMAgBMB2JQBYhhsgaHWwPewAA4gMKWVptwV1kGKoe2yeyxxvPedqFNsc7IeohamxS+wBURG4zOZCeAaFRKZDhHOulQ6l40IzsR4os8yXO/SFOSJYISOb09JMBks9DUtQMZQSF7jodY5MO4AVAulcAzXxvnPuP5gAAAA=="
   - src: /assets/images/gallery/highschool/03.webp
     thumb: /assets/images/gallery/highschool/thumbs/03.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQAAGXqE0qoiUmpS8EAD+ghA5YBvio6NHl1bcdNKbsr+SFPCvoHQRJmELJUYER0RWAmBpGnljEsXibwyVLS3Kp/nk4C6mFu3Uz2JIMGybt/fL4WpwjJ0Mryt01GMOcAA="
   - src: /assets/images/gallery/highschool/04.webp
     thumb: /assets/images/gallery/highschool/thumbs/04.webp
-    w: 720
-    h: 604
+    w: 480
+    h: 402
+    blur: "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABQBACdASoUABEAPu1urlIppiQiqAgBMB2JZwAFEAC294mJ0s6HiUk9GzMMAP4zrl1MNbxOd9a1X7STLrILPGvu04QJG7RiTjTaquSvYDyH+WDRaJdDNJvth+3NzPxrHfhw0m9SI2IDnoE16vPdB0DMpo4nh+fXlZxq6B0AivDmsDwAAAA="
   - src: /assets/images/gallery/highschool/05.webp
     thumb: /assets/images/gallery/highschool/thumbs/05.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoPABQAPu1iqU2ppaOiMAgBMB2JZgCdIDZC/4T2zi6nWQn9iygA/ovAxFz7TwgPCAuhcy5RDV0cEku4ME4sZkNQoUTMltMP+kwtOsV0ZaxhKIEk61dVzzfoRnvNqQIl0QhrlCsC0DMogaYFLaVmvfOARoOYuOnx2zB58pCCK4baJD58YIvWWJCnW8Lvt+9zQRFjj9kAAAA="
   - src: /assets/images/gallery/highschool/06.webp
     thumb: /assets/images/gallery/highschool/thumbs/06.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdMoGvzAPIZ+PAmVJuZPT6GMgA/hk7jjYub+8NwIN0TxfnKUtVyoHCpZw0mmKOOFco2r6TA9rPVd17LcjfCTP4Dz529Wsgw4NmBl9ciHl9bOO9c/QrDEpU/cQ0bAM3Ot19vKne0L8ZIbVvK8T5Tqum2d3o1p0Y1j+N7rmZTIHR3pkEyIKLVyKAY2AA"
   - src: /assets/images/gallery/highschool/07.webp
     thumb: /assets/images/gallery/highschool/thumbs/07.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYwC7AYvW7cayq2R0a6RLNP6iVdAA/u3hhIZKzplFcs63Ulm4r2Pe+o0Kc3q57U1Gf1rttr1b2GpCvvaJXOqGSu/hMubMIezqWmhTLnmgTiLH2x/M6Qgkp+jpqW7OI9P0GYRNZgAAAA=="
   - src: /assets/images/gallery/highschool/08.webp
     thumb: /assets/images/gallery/highschool/thumbs/08.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOmUABp2WVl04ui8q4AAP7vBuZGHnHmxi7+s+2o2Ed1PsVuNgfTKnqr2y4rA2rRDpuDWuxURhgYD5wvJpGxi6m1b5VgKm4T0F1Cu8qJf/FXmj50iKUdOU3zR8fs+hYuAAAA"
   - src: /assets/images/gallery/highschool/09.webp
     thumb: /assets/images/gallery/highschool/thumbs/09.webp
-    w: 720
-    h: 480
+    w: 480
+    h: 320
+    blur: "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZQDE2BbZpBiAJ/NmwrAA/ta9TPWYZUq66WBlp4TFpLYG8DU92+ezrXe5m1sESTNWe5HbyXuGAfstVq+zIV921OIsiOEkshrL88IF06tL0Ekurd6qGcWFjPXC0w/GEw58cgByji4U+w9WwFAAAA=="
   - src: /assets/images/gallery/highschool/10.webp
     thumb: /assets/images/gallery/highschool/thumbs/10.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQBWCP/wIDMy8XP7mbc1AAP6yKX42hiTzasOhucWlW3C+ypyhpsJVoHw0OKP1upwRZaZGOp81Em0YBq+Aa839AscwwR1wCp6slsU3MAziZZ8W1KA9zDa8j+qrbqi+kI8pGAAA"
   - src: /assets/images/gallery/highschool/11.webp
     thumb: /assets/images/gallery/highschool/thumbs/11.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZgCdABsvWjHWZmg8M1mAAOIgBOE6XvlzafV27yx4S3eq8NTxz80ibkX/lusvb7tpdmFY492FdbdNoDBuwySDiq3sDrIpihIvlePdha13PN9tdiZvzsb8U6+82xOqVTHR6mTgY9svHsWAAAA="
   - src: /assets/images/gallery/highschool/12.webp
     thumb: /assets/images/gallery/highschool/thumbs/12.webp
-    w: 406
-    h: 720
+    w: 270
+    h: 480
+    blur: "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwAwCdASoLABQAPu1iqU2ppaOiMAgBMB2JQBOgA8gGWafZOz7UAADhToH5os0nIKUMK+saFtfvr5Mpp6L3UPEEKOWh42FBg7e70ESnXWQXa2r4OJ7vv8KRXGQlvxlMN2cCVCnyKGhrtOjVRaRf8d9MKeFoAA=="
 
 harvard:
   - src: /assets/images/gallery/harvard/01.webp
     thumb: /assets/images/gallery/harvard/thumbs/01.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JagCdOUAAnzlyzW20cAD+Fhu35aOP+AHLg/oyCXF3B0ODjOggXCttEOhEgvA4ovlVbvixWrLf4paBnmm35km9+y1ig1UQJp47gg578B+2xHyjmy/AyI7gtKA+2aA1aD7CuDxjwesOqXNRmpmne6QJn8QUCc0LAP8EOIAA"
   - src: /assets/images/gallery/harvard/02.webp
     thumb: /assets/images/gallery/harvard/thumbs/02.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOgBERHDfuy55dCZM9F/ZgA/u2WJeZt+OhVv48SxEBmqfwh8RmXjyccq+XxFVtHXW11WuZItkjPLrcPQBU4P0q4zB8riG5mu247857ojkbL0QXEsDVsYbyFFMpKPn8rCDu9LQd7kmSwwwAAAA=="
   - src: /assets/images/gallery/harvard/03.webp
     thumb: /assets/images/gallery/harvard/thumbs/03.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYgCdMoAC2UvBfOg8auSLbQAA/tFDBfbE0zjWDlrD03HJgWfOhbnINw7JFqPyXioeEQ3Tq6g/XmP6ufG6VQ/inkjHI80WP4H4H/mo9Bmp4bm6bQkkkYcH8ZUh/AAA"
   - src: /assets/images/gallery/harvard/04.webp
     thumb: /assets/images/gallery/harvard/thumbs/04.webp
-    w: 720
-    h: 480
+    w: 480
+    h: 320
+    blur: "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQBACdASoUAA0APu1iqk2ppaQiMAgBMB2JZgCdMoR3Ir+UwAK07e6Uh10tNNlRAAD+siIkbOIix42JiJuAsFaryOk6rLAqog4D+nJUlhaM/cE7WgM2+kQqATc5mgrr8OGKHnjmCDfWwqrzF8t2FNPJ8RoAAA=="
   - src: /assets/images/gallery/harvard/05.webp
     thumb: /assets/images/gallery/harvard/thumbs/05.webp
-    w: 720
-    h: 480
+    w: 480
+    h: 320
+    blur: "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JQBOgBA/bYIeDgTLsQzAA4f/peYx+P8OXgQ8sZH6cKgODuuDUY38PZejE787AuXHxiZculH7FTlznn0gj7Ay5Ec5DNe2CKGFetdSoAAA="
   - src: /assets/images/gallery/harvard/06.webp
     thumb: /assets/images/gallery/harvard/thumbs/06.webp
-    w: 720
-    h: 541
+    w: 480
+    h: 361
+    blur: "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOkFTwXArkwV7a3ABVePonwAPJvkDMdIWO73m8WLrTK9QQ31tr9Qs4rdvdnPqAiCqt7Zy8aZZpKKRMiX+0IkkSBTvhbc+V04EWXSXWcSFXLIuWutCtVKQ9rYcHvhzpPxpKG0zxh6NtkI6JRDMgDvyJguBkbuW5DCDCyCz5Fd2r+AAA="
   - src: /assets/images/gallery/harvard/07.webp
     thumb: /assets/images/gallery/harvard/thumbs/07.webp
-    w: 720
-    h: 541
+    w: 480
+    h: 361
+    blur: "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOkEBVIHuoOtM/eHMsZnjPQAAD+ha5qZ5uMfbPgepFLRUZ8atV7PwtMRbn+zkjzoRZeDA5dr6NAgiasebQZ8rxhd/NoRqt2IjbOuiDDlkF7g0Kvv8JNTcWPbt8LYDXE2e78onHh7oovpmdA0MvCZqQPwXbZG8WTF2Sr0e0d0rx6Zk9OHiRofLQAAA=="
   - src: /assets/images/gallery/harvard/08.webp
     thumb: /assets/images/gallery/harvard/thumbs/08.webp
-    w: 720
-    h: 541
+    w: 480
+    h: 361
+    blur: "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZQDImCLNETrmTtmYaC8AAOJgDcl3r1MB3xgaKL91OBmNerZE4psb37vYqubjezx4aZIOp7LND/o8q8pRrpCdHUyKiRApJ7DO6YCJk6wW5AmmFKqGo6JEBs9yTLmhBYOfWUI+6ca4St0oFzU4UUNnXQrPkxFYwiO1JTEkAAA="
   - src: /assets/images/gallery/harvard/09.webp
     thumb: /assets/images/gallery/harvard/thumbs/09.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoPABQAPu1iqU2ppaOiMAgBMB2JZQDG9CBjAvBVE1IMikRAAP7vTO9l2wuUkVP/lwthX59R/ns2bVtl+B2c9XyXb3uWdo6bN/s824bv8lUvNaBFP2DjzRSEfzZ6zdyoqBJ7MyHub9u3sAeSNAA="
   - src: /assets/images/gallery/harvard/10.webp
     thumb: /assets/images/gallery/harvard/thumbs/10.webp
-    w: 720
-    h: 541
+    w: 480
+    h: 361
+    blur: "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JQBOmXkBQUDyqmY1u/xigAP1PdEW/zVTNEsRG565w3uM0zaBrAL6A5AUdRf5vYY+VW90yIwGuEbRh4cFWB6EkPkVXkOuHpT6gn2lqBSfVRrg9AI6Q/mmmD5/EGRn9Jf03eF75UcrxSZfSoOZvb714AAA="
   - src: /assets/images/gallery/harvard/11.webp
     thumb: /assets/images/gallery/harvard/thumbs/11.webp
-    w: 480
-    h: 720
+    w: 320
+    h: 480
+    blur: "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBACdASoNABQAPu1iqU2ppaOiMAgBMB2JbAC06CLG7ZapRBipxhDmHlYA/t/X3g2cuKKoACgu9B9N5720yIbkNvSqkyp2+EUu7huz6Lzz9+WvcbvYa9yEBxsL3lNEihK7TF/A7vvERDfJjukXdjd00613z9yyWoQyDyfzIcLYE+f9fkm2/Ld3XtRIDysK1RLibAAAAAA="
   - src: /assets/images/gallery/harvard/12.webp
     thumb: /assets/images/gallery/harvard/thumbs/12.webp
-    w: 720
-    h: 480
+    w: 480
+    h: 320
+    blur: "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoUAA0APu1iqU2ppaOiMAgBMB2JZgCdAYv+ttgljwCG5B5hUYAA/ucua7fX1tcmxBUKwThzqFC1ZTXcoHjFsUg3cSBg+4ZJe7yj/fA8+OGL2oyDLF9bm2YR83Q77lvD9DZodtiegGlQg/Z0sunF592RKr3wK3aL/7mECHZfnR+OV1YuuGYRZ+3fSAAAAA=="
   - src: /assets/images/gallery/harvard/13.webp
     thumb: /assets/images/gallery/harvard/thumbs/13.webp
-    w: 720
-    h: 480
+    w: 480
+    h: 320
+    blur: "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoUAA0APu1iqU2ppaQiMAgBMB2JZAAAVOKh0oUZQsR4kF07AAD3Tjc17Gy3gCRr1CmXAtV0kID+fMWMNN1HpC23yVD9u7KBoFH8b/VNwnbt/7xLcEowRK0XH6jxRwvH8+Mam/DzXHBrllNBb94axVrMLvqKfILyhabCQMwAAAA="
   - src: /assets/images/gallery/harvard/14.webp
     thumb: /assets/images/gallery/harvard/thumbs/14.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYwCsACHZx0EIEgsyUdMkqAD+6tg5m39KOb+Ue9oB50MvfkhJW3sJjJoIuH4TFJa2du7ETjfFmv9Zbvvnwd/6HDD6LvmGlHnrTWdAUzo7eReNoD0lhvHiM95eAA=="
   - src: /assets/images/gallery/harvard/15.webp
     thumb: /assets/images/gallery/harvard/thumbs/15.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACwAwCdASoUAA8APu1iqU2ppaQiMAgBMB2JYwCdMoACPM9OpEnjgAD8bK98Wu33DHbCRioygXNbWfGme3/11DSoiuOxAMHTXFoVuYd0hU2tVXay8cpaaEpaHDTesJRVwBKSvierewAAAA=="
 
 stanford:
   - src: /assets/images/gallery/stanford/01.webp
     thumb: /assets/images/gallery/stanford/thumbs/01.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYwCdACHaShffcdk7X2TQAAD+302xzutlW367LC220KXQOb5q01u/+6ADjTcSoaLt61nzJ9y+kaytPLPCMEqgAAA="
   - src: /assets/images/gallery/stanford/02.webp
     thumb: /assets/images/gallery/stanford/thumbs/02.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JaAC7AYxisKTqCXgLQnVn9gAA/O9lgIXBWGCgdUoKK6ZzgdeDjlLFNpmZLI0WUs1/KPmNhOrmYc+ojII4yZDcQXgQAOZgt10N3JHpW095gh/Hn+ZsmVlrWZoEMxfUWbc8+xjS07+QXVMtBFvp80kVDAft+t8lGxhwo2KOAAA="
   - src: /assets/images/gallery/stanford/03.webp
     thumb: /assets/images/gallery/stanford/thumbs/03.webp
-    w: 720
-    h: 480
+    w: 480
+    h: 320
+    blur: "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACQBACdASoUAA0APu1iqU2ppaOiMAgBMB2JYgC7FQgSYAO/Ufc6xUquA93kmwAA/ukINLNGWsU9ldZ9M/N5JE0futgmlGlC/itGjtjTlHUZSJ1zW8woGdMbsJmSykCoEn5gpDaya/1CSM3pkQmVSN7NSizMZ/KoYRaLbnmMxQJ6d2wiT0t/kRDcbH4RiasOIC0Z40NtCm7kVwAA"
   - src: /assets/images/gallery/stanford/04.webp
     thumb: /assets/images/gallery/stanford/thumbs/04.webp
-    w: 720
-    h: 480
+    w: 480
+    h: 320
+    blur: "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBACdASoUAA0APu1iqU2ppaQiMAgBMB2JZgC06Ywm5JEC+4B+DQ8euAAA/uxX3MCWkVLjdtbgwwfwbS0PRxNJdQTiaNafGqyoFqF6ikvUd8AqMp5yv0uLuVM4MwtITBo3fJC/SkR9RYRYOGPVEGuMLDKknEqRp0Dj/auEX3j2nr/E3EwXY6n2ATaWqF/JweiYUYAA"
   - src: /assets/images/gallery/stanford/05.webp
     thumb: /assets/images/gallery/stanford/thumbs/05.webp
-    w: 720
-    h: 481
+    w: 480
+    h: 321
+    blur: "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQAALwMdxFnyBQAD+56P4ajSQEPlagMCd2COqsNAs4ScbQU91MeYGG1GhjRLrVBVlNn7GE9HN3Ebr/j/AvtE9G9UaWiaW5enSAAAA"
   - src: /assets/images/gallery/stanford/06.webp
     thumb: /assets/images/gallery/stanford/thumbs/06.webp
-    w: 720
-    h: 475
+    w: 480
+    h: 317
+    blur: "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoUAA0APu1iqU2ppaQiMAgBMB2JYwAOcFuAIwa/Jn78XL01rMAA+PbhC612tXr9ijhph24TUeKXHVvXEy/03XVJXZg0pMULB+qQDUyIxAOE8FOAOUuIQZPE7xNP7+IgYUV0YlFIMZTdiALAAA5zM/wA"
   - src: /assets/images/gallery/stanford/07.webp
     thumb: /assets/images/gallery/stanford/thumbs/07.webp
-    w: 720
-    h: 480
+    w: 480
+    h: 320
+    blur: "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoUAA0APu1iqU2ppaOiMAgBMB2JZQC7B3gAawbpEAyq5T1oJAAA/b+ltLGmV39zAnqyzXe8NzrtqGaHLEr2jgJ2eAwGi7Z/1HA9ji2K9PmVx0CK9Yqxdv3RzociahsORtaWyYKLxGiU1oIw5CCrXbDAG4GgAA=="
   - src: /assets/images/gallery/stanford/08.webp
     thumb: /assets/images/gallery/stanford/thumbs/08.webp
-    w: 720
-    h: 549
+    w: 480
+    h: 366
+    blur: "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZQC7AB9fog6qnV2zU7i1WAD+aj7RTfjlqdm3RdhiOv+KbsPwOywuelt24PEOYWx0MxpEtor3BBcNH+KEm/URTacC9Mdm0UYvqTAHOSfLgfjQLp0Xqhm9V2VLfCcdfTJYYd8gz5oReSAA"
   - src: /assets/images/gallery/stanford/09.webp
     thumb: /assets/images/gallery/stanford/thumbs/09.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdAB9it29eqK92AlIXgAD0VaMnHL7muJ58K5m2vTRqmdhrNdS9H4RmskFPK1NoC0HbbtvfT6jgOPMa73eG5RV44WK258AR9PBuia3uIvcIs0pXEj+wUTOTq1303Z6qlG4ZUSNHJfMWir/kbueGP6ZrDnHPaJbgoAAA"
   - src: /assets/images/gallery/stanford/10.webp
     thumb: /assets/images/gallery/stanford/thumbs/10.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JZACdL1yBePd0DOMCw53EbkAA966y0dop0pbgKVVD88Vvyp/xCkWYU7fuFGQM69E/rhfgE/mkFo+xt7Yu4JMDyDpd43DrV9fi6M3IyTBkQUPS0yTe45OG7eWqi4strqnFWn/AAAA="
   - src: /assets/images/gallery/stanford/11.webp
     thumb: /assets/images/gallery/stanford/thumbs/11.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoPABQAPu1iqU2ppaOiMAgBMB2JZQC06BbpwYJrCLUazEAA/mEGLCtZSj54HSume8kQjzVZlSTUrkV3fgQBAeybqhtW9SIbjE2FOWbCnbpfpTLAYGMcHkqhMeFEIjUjghhYzXwnakAFzJUGJ3AAAA=="
   - src: /assets/images/gallery/stanford/12.webp
     thumb: /assets/images/gallery/stanford/thumbs/12.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoUAA8APu1iqU2ppaQiMAgBMB2JaACdL1yB7qvHNxLwcu9hjLAA/tc34Io9JQM44ncc8FqBOnVvy19q3tUeEqOY95yRT36jHNcRFqt2xiRykX1IIvnBVSpspUPwqHCpUl2pyzy4GWyMPBWE8Qcna4DcjEYeww1fyFAAAA=="
   - src: /assets/images/gallery/stanford/13.webp
     thumb: /assets/images/gallery/stanford/thumbs/13.webp
-    w: 720
-    h: 407
+    w: 480
+    h: 271
+    blur: "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoUAAsAPu1iqk2ppaQiMAgBMB2JbACdMoR2fzKDZTT1Dn8rd19OAP7IknHITnJxQco4LtQQ7oKjT2pZYZj7uJ76ZMbmyDT1hPJU5zJvAoVqsJl5ceK6LPzDzPbu3vl8CwuJMMLbUevx8Mh0+VdIJ166cFaeRo4LRZtYqHwDnF8+XaNZYcvRL56hawTAAA=="
   - src: /assets/images/gallery/stanford/14.webp
     thumb: /assets/images/gallery/stanford/thumbs/14.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbAC7MoAlxBbyp0+Hy5lLWaDtxt0AAP7V7EUO6Ti+cUeP4U9INa0o0q3lGIdK0+PE4KxYYltTYR6CHOqyLI7PyXajqP+/sXxVJhcxsuLYpl4SeanBbSsMAvwbScQWovC6WApAg9Vpphf3oV9w2jwFLvseKyg0cI7ebgoIJkMuAmoTIo4AAA=="
   - src: /assets/images/gallery/stanford/15.webp
     thumb: /assets/images/gallery/stanford/thumbs/15.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JZACdMoAB0AxCfYb2yNFAAPhD1NyOQUIN/Ro3GmFNXMUJ0R/CgB73Kri5xnQfwPVIzXRMgnvtOZe1TzdXQ85M0425cAGOqEzG0Nk0lvY2lneIIJwc6b0TFPpciI+GJs902WWYzZLOiiIBfGYBe02WM1gbS0tgNLbscu6GMLss9iusKYDpSkNQAAA="
   - src: /assets/images/gallery/stanford/16.webp
     thumb: /assets/images/gallery/stanford/thumbs/16.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JYwC2yYv0T87mixNdfsfIAP6Er6NxAkjh9GCCXB6T2OP7X18b6totG+N7J+CLZGgXff3kE6Z6sqDvKeH6KZiyBumoZzS0zF6b6otbERUQtt6kpi73tCIckfXGu0ig5ZDVyAAA"
   - src: /assets/images/gallery/stanford/17.webp
     thumb: /assets/images/gallery/stanford/thumbs/17.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABQBACdASoPABQAPu1iqU2ppaOiMAgBMB2JQBdmUGMACDowgDpkzGAzt5igAP6PDuPBwwyWmp/+5q5ym9fTaKfstZidlHfLkTmFV+pAauxbbPm194ipGNq+nvs7VqCk7WsD9yeQWkcIr59TcbI5ghxjXsOvaC5WFAryjqsSAAA="
   - src: /assets/images/gallery/stanford/18.webp
     thumb: /assets/images/gallery/stanford/thumbs/18.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoUAA8APu1iqU2ppaOiMAgBMB2JaACdMoLT9A49HWNQD4YB5zP94AD+4XlcRDuB76lVyUCQTWVqwHfpkvSPxaPn9eD+irLYPwz1NU+6U9eRcy6m3sLYA7MjLDFDnKHUsl2tiSQnPN6gnkXKXVHfRi2WHGnPFqMwwWvN7gBUxKBba+2JpkwbtVqogAA="
   - src: /assets/images/gallery/stanford/19.webp
     thumb: /assets/images/gallery/stanford/thumbs/19.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABQBACdASoPABQAPu1iqU2ppaOiMAgBMB2JYwDCgdwLf6Z3ZB8VO2vBlD2AAP6jHwoZ51FIe3PxX42u0PqK8nA3WjLp6Do9SqnG0juRZV8L5FeATTGuCaJ6rYEAtCWhNRyCy6X6/TbL8TpIygm1jpOXBUD3SbyMDyMKKM7vHvNde7zcBnLLkPO2pkIyNrqFFe8CFOpCuZbX2vtPj2XPtaffS/aLh7haflRAAA=="
   - src: /assets/images/gallery/stanford/20.webp
     thumb: /assets/images/gallery/stanford/thumbs/20.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoPABQAPu1iqk2ppaQiMAgBMB2JYwC2yCKUE3ir072pVmBwAPfM3+nxnUS09/p4Z7igYNC5lsoq+x0/zA/80o7t71B4QZyuZanAEAbH+Ghwd8AA"
   - src: /assets/images/gallery/stanford/21.webp
     thumb: /assets/images/gallery/stanford/thumbs/21.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoPABQAPu1iqU2ppaOiMAgBMB2JZQDKAB6AyvYNC1QK91AA/mmk8e/a6k2F1Ht+f6ggXMPM1jHPiULdhfP039rzDACtwdk2r9hde71axgBovvKfRMkh460qjZYm5IPi3gjL7dooN6wQkAAA"
   - src: /assets/images/gallery/stanford/22.webp
     thumb: /assets/images/gallery/stanford/thumbs/22.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoPABQAPu1kqU2ppaOiMAgBMB2JQBdhrgH6AAWrc1gGvZVkD17twAD+7VgKrgLzT0590Q5NpFJ4UiF3HgJcyOjJwCn9RK7uadg77GRDnrIDYZsqrNKFGvGOlNs8eES4ZZSoj/YkyTLwD6W7zMYODZ7JobufPZBRB6fAv5qcQAA="
   - src: /assets/images/gallery/stanford/23.webp
     thumb: /assets/images/gallery/stanford/thumbs/23.webp
-    w: 480
-    h: 720
+    w: 320
+    h: 480
+    blur: "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoNABQAPu1iqU2ppaOiMAgBMB2JbACdOUAAzAo3B1irY94OwAD+U/HgFdE544rFandC1WA/oKY3qNwDAFMpZWgLlAcBgDJmwxlh7ApHLzNgpZ1pZAVlFxTuDk7yG0yRadN0mbUG7DdBQ7FBYGAAAA=="
   - src: /assets/images/gallery/stanford/24.webp
     thumb: /assets/images/gallery/stanford/thumbs/24.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoUAA8APu1iqU2ppaOiMAgBMB2JYwCw7BrR90KVFcV49iWuAP6RtwLtZgxSoA4GJMBLwfKqmD8JKpsuTvKfH3IWdHKs3aRJadWzhe0pgOYVHEgmv7TD+v3RaywBDXF8vfJ9PHbK2C6V6AAA"
   - src: /assets/images/gallery/stanford/25.webp
     thumb: /assets/images/gallery/stanford/thumbs/25.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JYwC7MoADNASXchxeJ9yr4BSAAPtyVtTet0FYCznTr/8VkcqYtBdaLgdLIB4oIlh+o8mbd2vxRA3MkQK9BnwrBIJuH+HBgpYJfqV8s+ehmaLQWluaMuOHRXUIc5o/qrIAAA=="
   - src: /assets/images/gallery/stanford/26.webp
     thumb: /assets/images/gallery/stanford/thumbs/26.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoUAA8APu1iqU2ppaQiMAgBMB2JQBajUABpwnVVLXxuLfNUkIAA/t9MLyOf3GoOUbpb2tTSZAfmfu0Vb+yVkmZEVFzWMbFGS4kKofIsjZ0wUGxSRABCT82UUoT+FJTzJn+lFDaXiMKl+oTrFKzc+IFPLCocKLrZSSwAAA=="
   - src: /assets/images/gallery/stanford/27.webp
     thumb: /assets/images/gallery/stanford/thumbs/27.webp
-    w: 720
-    h: 480
+    w: 480
+    h: 320
+    blur: "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JZQC06BLwsg79pNRPHAD+qa+CPWJR20oqlbIPfeMXrjcgv3etpK6vAlhOnyKOMVMU6/HMHKiqG4WTNyRVCD8wXNBpVYb/2iLoA72XzsS/+OImdIZ6gvTIzw2AAA=="
   - src: /assets/images/gallery/stanford/28.webp
     thumb: /assets/images/gallery/stanford/thumbs/28.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBACdASoPABQAPu1iqU2ppaOiMAgBMB2JQBOgMZFchup/tIBnbDmEKAAA/dWjN0I0N5KsdjtcCMj7rl46tCdmW42eZ7H3gM/X5RLbM6az14lRiQr87RTY1dwqaNM79GJuPlcfpc5Yw4hHGOXMh2VAgcvNappDsCx1TUVyiuOhWZ712HNqDo3iGqWwpNb4jMAaDgkz9BaSAAAA"
   - src: /assets/images/gallery/stanford/29.webp
     thumb: /assets/images/gallery/stanford/thumbs/29.webp
-    w: 694
-    h: 720
+    w: 462
+    h: 480
+    blur: "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAACwBQCdASoTABQAPu1sqlGppaOiqAqpMB2JagC/Z8I/k8qgbwFojRio04O2hVqlwxSySD6lv1AA+iL4/PueC2BKM0XZae3NYevjUjZZho75UK2IIT81Wd/4zlZ0J5+kf3zzR8whvrG/N0MlJ9rGXaS4GAjeqVisdT9e3BS7BCaJ9IMqxN+lAO76rdc3r4vEEG2Vl23QeS2SPx/gSxaMHZisqbw01vyhrbf2rL2G9xmEMyuynmZp86t5vYeG4ogG4CEhs5W/X53beQo6lg7sDOznQHBgTDYgAAA="
   - src: /assets/images/gallery/stanford/30.webp
     thumb: /assets/images/gallery/stanford/thumbs/30.webp
-    w: 720
-    h: 480
+    w: 480
+    h: 320
+    blur: "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACQAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JYwAAXGOHlrI+DzTAAP7M1nSMlxjteSJ4CU/1QejUmY9BHrSqt40/cH+KqMPWx//M95gvh/e4bJ8wZD3O1fkgkEgjNKLRGHfPBXwSsPg0OJQO9khCopAvcDnjFAAA"
   - src: /assets/images/gallery/stanford/31.webp
     thumb: /assets/images/gallery/stanford/thumbs/31.webp
-    w: 540
-    h: 720
+    w: 360
+    h: 480
+    blur: "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACQBACdASoPABQAPu1iqU2ppaOiMAgBMB2JZgC7AdwA4Ukwb7xd27uLUb30vSQA/loV50roYUi0+udgLkQ43UpGwsqcvUfH4HSpZHaETUfdvMKvFgrp+Q8smIT/9SFoSiehCrtv/g4IlujdHDGVGkV0TPZ7abIrCfJN73n3mkvRbCn8czBBG8NwMzKI1iYKKWS0reZSb5kVVJVUfybyKcsAAAA="
   - src: /assets/images/gallery/stanford/32.webp
     thumb: /assets/images/gallery/stanford/thumbs/32.webp
-    w: 480
-    h: 720
+    w: 320
+    h: 480
+    blur: "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoNABQAPu1iqU2ppaOiMAgBMB2JZQC7ACHht3CjFE0hceOM+wAA/ukpYxtTB1G1tTK3KOmH7LNv3RL+U5kXt3skOfoW9vGy7mG0q7bsrEJSoX6B64yhuk6//DfS2uWU7JhbvfkAAAA="
   - src: /assets/images/gallery/stanford/33.webp
     thumb: /assets/images/gallery/stanford/thumbs/33.webp
-    w: 720
-    h: 540
+    w: 480
+    h: 360
+    blur: "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABQBACdASoUAA8APu1iqU2ppaOiMAgBMB2JbACdMoRwHuAAOnFDlsW5iE/AAP6vnfQ19SERUl78tKZPg87lxpJOxX2NJdNAHZ+18SO30/zdKrC78qdIXajNOQQDWyiFPvEr5dpVhWo89ct9oRMAAA=="
   - src: /assets/images/gallery/stanford/34.webp
     thumb: /assets/images/gallery/stanford/thumbs/34.webp
-    w: 720
-    h: 720
+    w: 480
+    h: 480
+    blur: "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBACdASoUABQAPu1ur1IppiQiqAgBMB2JZwC7AAbclEktskhTnayvE2IB2IAA/pfyvVnixp9tuSsebkRFqcJgZycKL4QT1iuGWHJl5N1OX/YusLmWGbZmKLpUXKdGjU26RYy6yw3lx5Sv/yR8gwiqwodGxlyflZ50uU5YALf8Xfkkbrzn4CjOPL/PisVbYWQpYtkXGWYuCaXgAAA="
   - src: /assets/images/gallery/stanford/35.webp
     thumb: /assets/images/gallery/stanford/thumbs/35.webp
-    w: 720
-    h: 481
+    w: 480
+    h: 321
+    blur: "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JYgCdH8ACMDoCxSYqwAD+05vzht4HlRlS8p4V3HFIhA/upBO4yn2VTL52QGLHFLPpC3LtiKKr7a6xHcRIRqXB537b5P+p4pg6Z6bsBAA="

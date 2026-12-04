@@ -49,7 +49,7 @@
   overflow: hidden;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
-  background: #1b2826;
+  background: #1b2826 50% 35% / cover no-repeat;   /* blurred placeholder set by JS */
 }
 .face.back { transform: rotateY(180deg); }
 .face img {
@@ -62,8 +62,8 @@
 }
 .face img.fade-in { opacity: 0; transition: opacity 1.8s ease; }
 .face img.fade-in.on { opacity: 1; }
-.face img.first { opacity: 0; transition: opacity .6s ease; }
-.face img.first.on { opacity: 1; }
+.face img { transition: opacity .35s ease; }
+.face img.loading { opacity: 0; }
 
 .mosaic-back {
   position: absolute;
@@ -109,7 +109,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .card { transition: none; }
-  .face img.fade-in, .face img.first { transition: opacity .3s ease; }
+  .face img.fade-in { transition: opacity .3s ease; }
 }
 
 /* The full-bleed mosaic uses 100vw; keep the scrollbar from causing sideways scroll. */

@@ -4,17 +4,17 @@ nav: cv
 ---
 {% comment %}
   Hidden photo gallery for an Education entry: a full-screen mosaic whose tiles
-  slowly crossfade between photos; clicking one flips it to a new photo. Front matter:
-    title, gallery: key in _data/galleries.yml
+  slowly crossfade between photos; clicking one flips it to a new photo.
+  Front matter: title, gallery (a key in _data/galleries.yml).
+  The script is inlined right after the tiles so photos start loading immediately.
 {% endcomment %}
 {% assign photos = site.data.galleries[page.gallery] %}
 <section class="mosaic-wrap" aria-label="{{ page.title }} photos">
   <h1 class="visually-hidden">{{ page.title }}</h1>
   <div class="mosaic" aria-hidden="true">
-    {% for i in (1..9) %}<div class="tile t{{ i }}"><div class="card"><div class="face front"><img alt=""></div><div class="face back"><img alt=""></div></div></div>{% endfor %}
+    {% for i in (1..9) %}<div class="tile t{{ i }}"><div class="card"><div class="face front"><img alt="" decoding="async"></div><div class="face back"><img alt="" decoding="async"></div></div></div>{% endfor %}
   </div>
+  <script type="application/json" id="gallery-photos">[{% for p in photos %}{"src":{{ p.src | relative_url | jsonify }},"thumb":{{ p.thumb | relative_url | jsonify }},"w":{{ p.w }},"h":{{ p.h }},"blur":{{ p.blur | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]</script>
+  <script>{% include gallery.js %}</script>
   <a class="mosaic-back" href="{{ '/cv/' | relative_url }}">← Back to CV</a>
 </section>
-
-<script type="application/json" id="gallery-photos">[{% for p in photos %}{"src":{{ p.src | relative_url | jsonify }},"thumb":{{ p.thumb | relative_url | jsonify }},"w":{{ p.w }},"h":{{ p.h }}}{% unless forloop.last %},{% endunless %}{% endfor %}]</script>
-<script src="{{ '/assets/js/gallery.js' | relative_url }}" defer></script>
