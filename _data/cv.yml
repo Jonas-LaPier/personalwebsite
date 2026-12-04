@@ -7,6 +7,7 @@
       end_date: Present
       description: ""
       link: ""
+      post: stanford
     - title: M.S. in Environmental Engineering
       organization: Stanford University
       location: Stanford, CA
@@ -14,6 +15,7 @@
       end_date: "2024"
       description: ""
       link: ""
+      post: stanford
     - title: B.S. in Environmental Engineering, Minor in Environmental Science and Public Policy
       organization: Harvard University
       location: Cambridge, MA
@@ -21,6 +23,15 @@
       end_date: "2021"
       description: Summa Cum Laude
       link: ""
+      post: harvard
+    - title: High School Diploma
+      organization: Central Valley High School
+      location: Spokane Valley, WA
+      start_date: ""
+      end_date: "2017"
+      description: ""
+      link: ""
+      post: central-valley-high-school
 
 - title: Articles and Publications
   items:

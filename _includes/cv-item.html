@@ -7,6 +7,6 @@
     {% if include.item.organization != '' %}<p class="meta">{{ include.item.organization }}{% if include.item.location != '' %} · {{ include.item.location }}{% endif %}</p>{% endif %}
     {% if include.item.description != '' %}<p class="description">{{ include.item.description }}</p>{% endif %}
     {% if include.item.details %}<ul class="cv-details">{% for detail in include.item.details %}<li>{{ detail }}</li>{% endfor %}</ul>{% endif %}
-    {% if cv_post %}<p class="cv-item-links"><a href="{{ cv_post.url | relative_url }}">Summary{% if cv_post.files %} &amp; files{% endif %} →</a>{% if include.item.link != '' %}<a href="{{ include.item.link }}" target="_blank" rel="noopener">Original ↗</a>{% endif %}</p>{% endif %}
+    {% if cv_post %}<p class="cv-item-links"><a href="{{ cv_post.url | relative_url }}">{% if cv_post.gallery %}Photos{% else %}Summary{% if cv_post.files %} &amp; files{% endif %}{% endif %} →</a>{% if include.item.link != '' %}<a href="{{ include.item.link }}" target="_blank" rel="noopener">Original ↗</a>{% endif %}</p>{% endif %}
   </div>
 </article>

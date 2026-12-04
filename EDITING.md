@@ -60,6 +60,10 @@ files:
 
 `related:` lists other CV post names to link at the bottom of the page.
 
+## Education photo galleries
+
+The Education entries link to photo pages: `_cv_posts/stanford.md`, `harvard.md` and `central-valley-high-school.md` (`layout: gallery`). The photos for each are listed in `_data/galleries.yml`. To add a photo, resize it to about 1800px on the long side (plus a ~720px copy in `thumbs/`), remove its location metadata, put it in `assets/images/gallery/<set>/`, and add a line to `galleries.yml`.
+
 ## Preview and publishing
 
 After each commit, open the repository's **Actions** tab to watch the Pages build. Published changes may take several minutes to appear. For an unpublished preview, create a branch, make your edits there, and merge it into `main` when ready.

@@ -1,6 +1,8 @@
 ---
 layout: cv-post
 title: "Electrochemical Reduction of Bromo-Aromatics on Activated Carbon Electrodes"
+cover_image: /assets/images/cv/acs-2023-talk.webp
+cover_alt: Jonas presenting at the ACS Fall 2023 meeting in San Francisco
 related:
   - debromination-activated-carbon-cathodes
 # To add a viewable/downloadable file, put it in assets/files/cv/ and uncomment:

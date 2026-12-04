@@ -1,0 +1,257 @@
+# Photo galleries for the Education entries on the CV.
+# Images live in assets/images/gallery/<set>/ (full size) and .../thumbs/ (grid).
+# Add a line per photo; w/h are the thumbnail's pixel size (used to avoid layout jump).
+
+highschool:
+  - src: /assets/images/gallery/highschool/01.webp
+    thumb: /assets/images/gallery/highschool/thumbs/01.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/highschool/02.webp
+    thumb: /assets/images/gallery/highschool/thumbs/02.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/highschool/03.webp
+    thumb: /assets/images/gallery/highschool/thumbs/03.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/highschool/04.webp
+    thumb: /assets/images/gallery/highschool/thumbs/04.webp
+    w: 720
+    h: 604
+  - src: /assets/images/gallery/highschool/05.webp
+    thumb: /assets/images/gallery/highschool/thumbs/05.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/highschool/06.webp
+    thumb: /assets/images/gallery/highschool/thumbs/06.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/highschool/07.webp
+    thumb: /assets/images/gallery/highschool/thumbs/07.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/highschool/08.webp
+    thumb: /assets/images/gallery/highschool/thumbs/08.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/highschool/09.webp
+    thumb: /assets/images/gallery/highschool/thumbs/09.webp
+    w: 720
+    h: 480
+  - src: /assets/images/gallery/highschool/10.webp
+    thumb: /assets/images/gallery/highschool/thumbs/10.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/highschool/11.webp
+    thumb: /assets/images/gallery/highschool/thumbs/11.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/highschool/12.webp
+    thumb: /assets/images/gallery/highschool/thumbs/12.webp
+    w: 406
+    h: 720
+
+harvard:
+  - src: /assets/images/gallery/harvard/01.webp
+    thumb: /assets/images/gallery/harvard/thumbs/01.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/harvard/02.webp
+    thumb: /assets/images/gallery/harvard/thumbs/02.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/harvard/03.webp
+    thumb: /assets/images/gallery/harvard/thumbs/03.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/harvard/04.webp
+    thumb: /assets/images/gallery/harvard/thumbs/04.webp
+    w: 720
+    h: 480
+  - src: /assets/images/gallery/harvard/05.webp
+    thumb: /assets/images/gallery/harvard/thumbs/05.webp
+    w: 720
+    h: 480
+  - src: /assets/images/gallery/harvard/06.webp
+    thumb: /assets/images/gallery/harvard/thumbs/06.webp
+    w: 720
+    h: 541
+  - src: /assets/images/gallery/harvard/07.webp
+    thumb: /assets/images/gallery/harvard/thumbs/07.webp
+    w: 720
+    h: 541
+  - src: /assets/images/gallery/harvard/08.webp
+    thumb: /assets/images/gallery/harvard/thumbs/08.webp
+    w: 720
+    h: 541
+  - src: /assets/images/gallery/harvard/09.webp
+    thumb: /assets/images/gallery/harvard/thumbs/09.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/harvard/10.webp
+    thumb: /assets/images/gallery/harvard/thumbs/10.webp
+    w: 720
+    h: 541
+  - src: /assets/images/gallery/harvard/11.webp
+    thumb: /assets/images/gallery/harvard/thumbs/11.webp
+    w: 480
+    h: 720
+  - src: /assets/images/gallery/harvard/12.webp
+    thumb: /assets/images/gallery/harvard/thumbs/12.webp
+    w: 720
+    h: 480
+  - src: /assets/images/gallery/harvard/13.webp
+    thumb: /assets/images/gallery/harvard/thumbs/13.webp
+    w: 720
+    h: 480
+  - src: /assets/images/gallery/harvard/14.webp
+    thumb: /assets/images/gallery/harvard/thumbs/14.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/harvard/15.webp
+    thumb: /assets/images/gallery/harvard/thumbs/15.webp
+    w: 720
+    h: 540
+
+stanford:
+  - src: /assets/images/gallery/stanford/01.webp
+    thumb: /assets/images/gallery/stanford/thumbs/01.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/02.webp
+    thumb: /assets/images/gallery/stanford/thumbs/02.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/03.webp
+    thumb: /assets/images/gallery/stanford/thumbs/03.webp
+    w: 720
+    h: 480
+  - src: /assets/images/gallery/stanford/04.webp
+    thumb: /assets/images/gallery/stanford/thumbs/04.webp
+    w: 720
+    h: 480
+  - src: /assets/images/gallery/stanford/05.webp
+    thumb: /assets/images/gallery/stanford/thumbs/05.webp
+    w: 720
+    h: 481
+  - src: /assets/images/gallery/stanford/06.webp
+    thumb: /assets/images/gallery/stanford/thumbs/06.webp
+    w: 720
+    h: 475
+  - src: /assets/images/gallery/stanford/07.webp
+    thumb: /assets/images/gallery/stanford/thumbs/07.webp
+    w: 720
+    h: 480
+  - src: /assets/images/gallery/stanford/08.webp
+    thumb: /assets/images/gallery/stanford/thumbs/08.webp
+    w: 720
+    h: 549
+  - src: /assets/images/gallery/stanford/09.webp
+    thumb: /assets/images/gallery/stanford/thumbs/09.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/10.webp
+    thumb: /assets/images/gallery/stanford/thumbs/10.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/11.webp
+    thumb: /assets/images/gallery/stanford/thumbs/11.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/stanford/12.webp
+    thumb: /assets/images/gallery/stanford/thumbs/12.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/13.webp
+    thumb: /assets/images/gallery/stanford/thumbs/13.webp
+    w: 720
+    h: 407
+  - src: /assets/images/gallery/stanford/14.webp
+    thumb: /assets/images/gallery/stanford/thumbs/14.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/15.webp
+    thumb: /assets/images/gallery/stanford/thumbs/15.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/16.webp
+    thumb: /assets/images/gallery/stanford/thumbs/16.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/17.webp
+    thumb: /assets/images/gallery/stanford/thumbs/17.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/stanford/18.webp
+    thumb: /assets/images/gallery/stanford/thumbs/18.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/19.webp
+    thumb: /assets/images/gallery/stanford/thumbs/19.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/stanford/20.webp
+    thumb: /assets/images/gallery/stanford/thumbs/20.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/stanford/21.webp
+    thumb: /assets/images/gallery/stanford/thumbs/21.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/stanford/22.webp
+    thumb: /assets/images/gallery/stanford/thumbs/22.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/stanford/23.webp
+    thumb: /assets/images/gallery/stanford/thumbs/23.webp
+    w: 480
+    h: 720
+  - src: /assets/images/gallery/stanford/24.webp
+    thumb: /assets/images/gallery/stanford/thumbs/24.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/25.webp
+    thumb: /assets/images/gallery/stanford/thumbs/25.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/26.webp
+    thumb: /assets/images/gallery/stanford/thumbs/26.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/27.webp
+    thumb: /assets/images/gallery/stanford/thumbs/27.webp
+    w: 720
+    h: 480
+  - src: /assets/images/gallery/stanford/28.webp
+    thumb: /assets/images/gallery/stanford/thumbs/28.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/stanford/29.webp
+    thumb: /assets/images/gallery/stanford/thumbs/29.webp
+    w: 694
+    h: 720
+  - src: /assets/images/gallery/stanford/30.webp
+    thumb: /assets/images/gallery/stanford/thumbs/30.webp
+    w: 720
+    h: 480
+  - src: /assets/images/gallery/stanford/31.webp
+    thumb: /assets/images/gallery/stanford/thumbs/31.webp
+    w: 540
+    h: 720
+  - src: /assets/images/gallery/stanford/32.webp
+    thumb: /assets/images/gallery/stanford/thumbs/32.webp
+    w: 480
+    h: 720
+  - src: /assets/images/gallery/stanford/33.webp
+    thumb: /assets/images/gallery/stanford/thumbs/33.webp
+    w: 720
+    h: 540
+  - src: /assets/images/gallery/stanford/34.webp
+    thumb: /assets/images/gallery/stanford/thumbs/34.webp
+    w: 720
+    h: 720
+  - src: /assets/images/gallery/stanford/35.webp
+    thumb: /assets/images/gallery/stanford/thumbs/35.webp
+    w: 720
+    h: 481

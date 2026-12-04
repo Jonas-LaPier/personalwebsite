@@ -27,6 +27,8 @@ nav: cv
     {% endif %}
   </header>
 
+  {% if page.cover_image %}<img class="cv-post-cover" src="{{ page.cover_image | relative_url }}" alt="{{ page.cover_alt | default: '' }}">{% endif %}
+
   <div class="prose article-body">{{ content }}</div>
 
   {% for file in page.files %}
