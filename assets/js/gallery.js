@@ -6,7 +6,7 @@
   if (!photos.length) return;
 
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const SWAP_EVERY = 2600;   // ms between swaps
+  const SWAP_EVERY = 6000;   // ms between swaps
   const FADE = 1800;         // must match the CSS opacity transition
 
   // ---------- Mosaic ----------

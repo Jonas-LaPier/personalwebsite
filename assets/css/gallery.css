@@ -42,11 +42,10 @@
   object-fit: cover;
   object-position: 50% 35%;
   opacity: 0;
-  transform: scale(1.02);
-  transition: opacity 1.8s ease, transform 14s ease-out;
+  transition: opacity 1.8s ease;
 }
-.tile img.on { opacity: 1; transform: scale(1.1); }
-.tile img.instant { transition: opacity .6s ease, transform 14s ease-out; }
+.tile img.on { opacity: 1; }
+.tile img.instant { transition: opacity .6s ease; }
 
 .mosaic-back {
   position: absolute;
@@ -91,7 +90,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tile img, .tile img.on { transition: opacity .3s ease; transform: none; }
+  .tile img, .tile img.on { transition: opacity .3s ease; }
 }
 
 /* The full-bleed mosaic uses 100vw; keep the scrollbar from causing sideways scroll. */
