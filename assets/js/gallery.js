@@ -1,45 +1,78 @@
-// Lightbox for the education photo galleries.
+// Education galleries: a full-screen mosaic that slowly swaps photos in and out.
 (() => {
-  const links = [...document.querySelectorAll('.photo-grid .photo')];
-  const box = document.querySelector('.lightbox');
-  if (!links.length || !box || typeof box.showModal !== 'function') return;
+  const data = document.getElementById('gallery-photos');
+  if (!data) return;
+  const photos = JSON.parse(data.textContent);
+  if (!photos.length) return;
 
-  const img = box.querySelector('img');
-  const count = box.querySelector('.lb-count');
-  let current = 0;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const SWAP_EVERY = 2600;   // ms between swaps
+  const FADE = 1800;         // must match the CSS opacity transition
 
-  const show = (i) => {
-    current = (i + links.length) % links.length;
-    img.src = links[current].href;
-    count.textContent = `${current + 1} / ${links.length}`;
-    // Warm the next image so arrowing through feels instant.
-    new Image().src = links[(current + 1) % links.length].href;
+  // ---------- Mosaic ----------
+  const allTiles = [...document.querySelectorAll('.mosaic .tile')];
+  const visibleTiles = () => allTiles.filter((t) => t.offsetParent !== null);
+  const shown = new Map();   // tile -> photo index
+  const shape = (tile) => {
+    const r = tile.getBoundingClientRect();
+    return r.height > r.width * 1.15 ? 'tall' : r.width > r.height * 1.15 ? 'wide' : 'square';
+  };
+  const fits = (p, s) => (s === 'tall' ? p.h > p.w : s === 'wide' ? p.w >= p.h : true);
+  const big = (tile) => tile.getBoundingClientRect().width > 420;
+
+  const pick = (tile, exclude = null) => {
+    const inUse = new Set(shown.values());
+    if (exclude !== null) inUse.add(exclude);
+    const free = photos.map((_, i) => i).filter((i) => !inUse.has(i));
+    if (!free.length) return null;
+    const s = shape(tile);
+    const good = free.filter((i) => fits(photos[i], s));
+    const pool = good.length ? good : free;
+    return pool[Math.floor(Math.random() * pool.length)];
   };
 
-  links.forEach((a, i) => a.addEventListener('click', (e) => {
-    e.preventDefault();
-    show(i);
-    box.showModal();
-  }));
+  const place = (tile, index, instant) => {
+    const [a, b] = tile.querySelectorAll('img');
+    const front = a.classList.contains('on') ? a : b.classList.contains('on') ? b : null;
+    const back = front === a ? b : a;
+    const p = photos[index];
+    shown.set(tile, index);
+    back.onload = () => {
+      back.classList.toggle('instant', !!instant);
+      back.classList.add('on');
+      if (front) front.classList.remove('on');
+    };
+    back.removeAttribute('src');   // guarantees onload fires even for a repeat photo
+    back.src = big(tile) ? p.src : p.thumb;
+  };
 
-  box.querySelector('.lb-close').addEventListener('click', () => box.close());
-  box.querySelector('.lb-prev').addEventListener('click', () => show(current - 1));
-  box.querySelector('.lb-next').addEventListener('click', () => show(current + 1));
-  box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
-  box.addEventListener('close', () => img.removeAttribute('src'));
+  const fill = () => {
+    shown.clear();
+    allTiles.forEach((t) => t.querySelectorAll('img').forEach((i) => { i.classList.remove('on'); i.removeAttribute('src'); }));
+    visibleTiles().forEach((t) => { const i = pick(t); if (i !== null) place(t, i, true); });
+  };
+  fill();
 
-  document.addEventListener('keydown', (e) => {
-    if (!box.open) return;
-    if (e.key === 'ArrowRight') show(current + 1);
-    if (e.key === 'ArrowLeft') show(current - 1);
-  });
+  let lastTile = null;
+  const swap = () => {
+    if (document.hidden) return;
+    const tiles = visibleTiles().filter((t) => t !== lastTile);
+    const tile = tiles[Math.floor(Math.random() * tiles.length)];
+    if (!tile) return;
+    const i = pick(tile, shown.get(tile));   // never re-pick the photo it already shows
+    if (i === null) return;
+    place(tile, i, false);
+    lastTile = tile;
+  };
+  if (!reduced && photos.length > visibleTiles().length) setInterval(swap, SWAP_EVERY);
 
-  let startX = null;
-  box.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
-  box.addEventListener('touchend', (e) => {
-    if (startX === null) return;
-    const dx = e.changedTouches[0].clientX - startX;
-    if (Math.abs(dx) > 40) show(current + (dx < 0 ? 1 : -1));
-    startX = null;
+  let resizeTimer;
+  let lastCount = visibleTiles().length;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      const n = visibleTiles().length;
+      if (n !== lastCount) { lastCount = n; fill(); }
+    }, 250);
   });
 })();
