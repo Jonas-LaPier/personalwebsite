@@ -7,6 +7,10 @@ nav: about
     <p class="eyebrow">Hello, I’m</p>
     <h1>{{ site.title }}.</h1>
     <p class="tagline">Environmental chemistry, computational chemistry, and sometimes other stuff too</p>
+    <p class="hero-links">
+      {% if site.email != '' %}<a href="mailto:{{ site.email }}">Email</a>{% endif %}
+      {% if site.linkedin_url != '' %}<a href="{{ site.linkedin_url }}" target="_blank" rel="noopener">LinkedIn ↗</a>{% endif %}
+    </p>
   </div>
   {% if site.portrait != '' %}
     <div class="portrait-wrap">
