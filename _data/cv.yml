@@ -15,7 +15,6 @@
       end_date: "2024"
       description: ""
       link: ""
-      post: stanford
     - title: B.S. in Environmental Engineering, Minor in Environmental Science and Public Policy
       organization: Harvard University
       location: Cambridge, MA
@@ -69,7 +68,7 @@
       link: https://doi.org/10.1177/24723444231159856
     - title: "HazeL: A Low-Cost Learning Platform for Aerosol Measurements"
       post: hazel-aerosol-learning-platform
-      organization: Andrew de Vera G, Brown B, Cortesa S, Dai M, Bruno J, LaPier J, Sule N, Hancock M, Yoon B, Chalah A, Sunderland E, Wofsy C
+      organization: Andrew de Vera G, Brown B, Cortesa S, Dai M, Bruno J, LaPier J, Sule N, Hancock M, Yoon B, Chalah A, Sunderland E, Wofsy C · Journal of Chemical Education 99(9), 3203–3210
       location: ""
       start_date: ""
       end_date: "2022"
@@ -173,8 +172,8 @@
       post: stanford-teaching-assistant
       organization: Stanford University
       location: Stanford, CA
-      start_date: Winter 2025
-      end_date: Summer 2025
+      start_date: ""
+      end_date: Winter & Summer 2025
       description: ""
       details:
         - TA for Aquatic and Organic Chemistry for Environmental Engineering with Professor Mitch

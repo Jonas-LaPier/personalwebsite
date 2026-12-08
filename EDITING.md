@@ -67,3 +67,14 @@ The Education entries link to photo pages: `_cv_posts/stanford.md`, `harvard.md`
 ## Preview and publishing
 
 After each commit, open the repository's **Actions** tab to watch the Pages build. Published changes may take several minutes to appear. For an unpublished preview, create a branch, make your edits there, and merge it into `main` when ready.
+
+## CV PDF
+
+`assets/files/LaPier_CV.pdf` (the CV page's "Download PDF" link) is generated from `_data/cv.yml`, so it always matches the website. After editing `cv.yml`, rebuild it on a Mac with Microsoft Office installed (for the Cambria font):
+
+```
+pip install reportlab pyyaml
+python tools/build_cv_pdf.py
+```
+
+The name and contact line at the top of the PDF are set in `tools/build_cv_pdf.py`.

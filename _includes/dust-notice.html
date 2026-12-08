@@ -1,0 +1,14 @@
+{% comment %} One-time "under construction" notice. Shown once per browser (remembered in localStorage). Delete this include from _layouts/default.html to retire it. {% endcomment %}
+<dialog class="dust-notice" id="dust-notice" aria-labelledby="dust-notice-text">
+  <p id="dust-notice-text">Pardon my dust, I’m still in the process of completing the website.</p>
+  <form method="dialog"><button autofocus>Got it</button></form>
+</dialog>
+<script>
+(function () {
+  var KEY = 'dust-notice-seen', d = document.getElementById('dust-notice');
+  if (!d || typeof d.showModal !== 'function') return;
+  try { if (localStorage.getItem(KEY)) return; localStorage.setItem(KEY, '1'); } catch (e) {}
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+  d.showModal();
+})();
+</script>
